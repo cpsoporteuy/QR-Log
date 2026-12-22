@@ -1,0 +1,6 @@
+{
+  "name": "QRlog",
+  "description": "Escanea códigos QR desde la cámara o una imagen, consulta claramente a dónde llevan y abre el enlace de forma segura.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
